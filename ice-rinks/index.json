@@ -1,10 +1,70 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:09Z",
  "folder": "ice-rinks",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 3,
+ "count": 11,
  "items": [
+  {
+   "n": "apex-ice-arena-exterior.jpg",
+   "s": 497091,
+   "h1": "5e445075c03804c80ca7491f65ea9d89c16a63e1",
+   "d": 1786486892,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/apex-ice-arena-exterior.jpg.webp"
+  },
+  {
+   "n": "apex-ice-arena-rink.jpg",
+   "s": 384705,
+   "h1": "9bae8bcc2eda2ff44b50f363caf52852dd2e0b02",
+   "d": 1786498727,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/apex-ice-arena-rink.jpg.webp"
+  },
+  {
+   "n": "crossover-amha-texas-wall-sign.jpg",
+   "s": 493132,
+   "h1": "f52790a9dc732d1315cb3f5229f81556a2602ded",
+   "d": 1788192965,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/crossover-amha-texas-wall-sign.jpg.webp"
+  },
+  {
+   "n": "crossover-ice-rink-hockey-practice.jpg",
+   "s": 439185,
+   "h1": "1e27ad45d8f6e23f42089f3242123d2de2a6c9ee",
+   "d": 1788192754,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/crossover-ice-rink-hockey-practice.jpg.webp"
+  },
+  {
+   "n": "crossover-lobby-amha-texas-wall-sign.jpg",
+   "s": 412821,
+   "h1": "8f7e1862f70cc9c231d683a95f641158c9855296",
+   "d": 1788192965,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/crossover-lobby-amha-texas-wall-sign.jpg.webp"
+  },
+  {
+   "n": "crossover-stairwell.jpg",
+   "s": 447960,
+   "h1": "0594e0f90026447118f337c8dcfdfb4e71a4961e",
+   "d": 1788192754,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/crossover-stairwell.jpg.webp"
+  },
   {
    "n": "empty-ice-rink-wide-view.jpg",
    "s": 465165,
@@ -14,6 +74,26 @@
    "ht": 1920,
    "t": ".thumbs/empty-ice-rink-wide-view.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "fieldhouse-ice-rink-public-skate.jpg",
+   "s": 368617,
+   "h1": "dd833a834fe031b6a4556f344b97befa30b00d5f",
+   "d": 1787081638,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/fieldhouse-ice-rink-public-skate.jpg.webp"
+  },
+  {
+   "n": "hockey-rink-empty-ice.jpg",
+   "s": 444905,
+   "h1": "a4785940b4764ada3c57dd56d814bd8ae1ad2eb5",
+   "d": 1787083799,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/hockey-rink-empty-ice.jpg.webp"
   },
   {
    "n": "ice-field-facility-entrance-hallway.jpg",

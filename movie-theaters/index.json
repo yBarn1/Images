@@ -1,9 +1,9 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:10Z",
  "folder": "movie-theaters",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 2,
+ "count": 3,
  "items": [
   {
    "n": "actor-drinking-soda-commercial-theater-screen.jpg",
@@ -14,6 +14,16 @@
    "ht": 4284,
    "t": ".thumbs/actor-drinking-soda-commercial-theater-screen.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "regal-cinema-entrance-dusk.jpg",
+   "s": 385846,
+   "h1": "450c1adb363d0ccc51f5d7fc2351a7849d5359da",
+   "d": 1786798356,
+   "w": 2000,
+   "ht": 1125,
+   "e": 0,
+   "t": ".thumbs/regal-cinema-entrance-dusk.jpg.webp"
   },
   {
    "n": "sunset-coastal-landscape-on-theater-screen.jpg",

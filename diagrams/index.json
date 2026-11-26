@@ -1,10 +1,30 @@
 {
- "generated": "2026-10-03T02:27:01Z",
+ "generated": "2026-11-26T22:35:08Z",
  "folder": "diagrams",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 2,
+ "count": 16,
  "items": [
+  {
+   "n": "airline-passengers-actual-vs-predicted.png",
+   "s": 332260,
+   "h1": "61a62abca3bce81d8ed2e050afd5d29b7b753b54",
+   "d": 1788902682,
+   "w": 1631,
+   "ht": 988,
+   "e": 0,
+   "t": ".thumbs/airline-passengers-actual-vs-predicted.png.webp"
+  },
+  {
+   "n": "anomaly-detection-peaks-troughs-sketch.png",
+   "s": 103271,
+   "h1": "1933b4ea390cebb0d8cde47e90c1414b9394a28f",
+   "d": 1788902682,
+   "w": 999,
+   "ht": 666,
+   "e": 0,
+   "t": ".thumbs/anomaly-detection-peaks-troughs-sketch.png.webp"
+  },
   {
    "n": "bayes-theorem-formula.png",
    "s": 135776,
@@ -16,6 +36,56 @@
    "e": 0
   },
   {
+   "n": "box-plot-anatomy-diagram.jpg",
+   "s": 77687,
+   "h1": "9a0d94bd17aca88614eece7338fb47e4d27d1eec",
+   "d": 1788902682,
+   "w": 2000,
+   "ht": 770,
+   "e": 0,
+   "t": ".thumbs/box-plot-anatomy-diagram.jpg.webp"
+  },
+  {
+   "n": "concordance-correlation-coefficient-formula.png",
+   "s": 13073,
+   "h1": "4fb1f1873e80e9bec3464e219ad4a921a08d0c01",
+   "d": 1788902682,
+   "w": 600,
+   "ht": 400,
+   "e": 0,
+   "t": ".thumbs/concordance-correlation-coefficient-formula.png.webp"
+  },
+  {
+   "n": "mean-variance-and-agreement-metrics-for-regression.png",
+   "s": 63033,
+   "h1": "93bdad734de44db503169b0dca755bdf0f486011",
+   "d": 1787242533,
+   "w": 600,
+   "ht": 400,
+   "e": 0,
+   "t": ".thumbs/mean-variance-and-agreement-metrics-for-regression.png.webp"
+  },
+  {
+   "n": "medallion-architecture-bronze-silver-gold.png",
+   "s": 359141,
+   "h1": "16d008affa147e3c0aa471b5ca453f4907c6b25f",
+   "d": 1788902682,
+   "w": 900,
+   "ht": 600,
+   "e": 0,
+   "t": ".thumbs/medallion-architecture-bronze-silver-gold.png.webp"
+  },
+  {
+   "n": "one-hot-encoding-diagram.png",
+   "s": 16014,
+   "h1": "9d2d745f0dfdb65a140a7f427526ba7970dcb981",
+   "d": 1788902682,
+   "w": 400,
+   "ht": 300,
+   "e": 0,
+   "t": ".thumbs/one-hot-encoding-diagram.png.webp"
+  },
+  {
    "n": "prefect-orchestrator.png",
    "s": 48406,
    "h1": "c2edbeb186a0d538e12467c62cc2710b97d63c79",
@@ -24,6 +94,76 @@
    "ht": 300,
    "t": ".thumbs/prefect-orchestrator.png.webp",
    "e": 0
+  },
+  {
+   "n": "red-chairs-long-data.webp",
+   "s": 40730,
+   "h1": "f896e254c196a9c3a8728b007ec7c7c0b0336bed",
+   "d": 1788800953,
+   "w": 1600,
+   "ht": 1200,
+   "e": 0,
+   "t": ".thumbs/red-chairs-long-data.webp.webp"
+  },
+  {
+   "n": "red-chairs-wide-data.webp",
+   "s": 55582,
+   "h1": "fda763ac60c362a30744ab8a50223f318c5d452c",
+   "d": 1788801376,
+   "w": 1600,
+   "ht": 1200,
+   "e": 0,
+   "t": ".thumbs/red-chairs-wide-data.webp.webp"
+  },
+  {
+   "n": "time-series-decomposition-components.webp",
+   "s": 134364,
+   "h1": "491644f94b1088b5d059fccae1db129799e60697",
+   "d": 1788902682,
+   "w": 1247,
+   "ht": 1407,
+   "e": 0,
+   "t": ".thumbs/time-series-decomposition-components.webp.webp"
+  },
+  {
+   "n": "variance-components-coefficient-of-determination-r2.png",
+   "s": 8416,
+   "h1": "7c5eb5bbcca2878e322376844b4f25bce34c39a8",
+   "d": 1787237768,
+   "w": 300,
+   "ht": 200,
+   "e": 0,
+   "t": ".thumbs/variance-components-coefficient-of-determination-r2.png.webp"
+  },
+  {
+   "n": "zernike-modes-ascii-grid.png",
+   "s": 104978,
+   "h1": "00710428aa50bc33bd77789124005a441dac8eef",
+   "d": 1788902682,
+   "w": 800,
+   "ht": 800,
+   "e": 0,
+   "t": ".thumbs/zernike-modes-ascii-grid.png.webp"
+  },
+  {
+   "n": "zernike-pyramid-noll-1200x800.png",
+   "s": 453020,
+   "h1": "8d84723f4bc406cbe3adb95c5dd99ab4259bb9d8",
+   "d": 1786507258,
+   "w": 1200,
+   "ht": 800,
+   "e": 0,
+   "t": ".thumbs/zernike-pyramid-noll-1200x800.png.webp"
+  },
+  {
+   "n": "zernike-pyramid-noll-800x800.png",
+   "s": 435628,
+   "h1": "11f5e5aac58ec04bcfdd811a1d89f1f681f16ca8",
+   "d": 1786507258,
+   "w": 800,
+   "ht": 800,
+   "e": 0,
+   "t": ".thumbs/zernike-pyramid-noll-800x800.png.webp"
   }
  ]
 }

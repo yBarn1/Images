@@ -1,0 +1,29 @@
+{
+ "generated": "2026-11-26T22:35:14Z",
+ "folder": "shipping",
+ "thumb_dir": ".thumbs",
+ "thumb_width": 480,
+ "count": 2,
+ "items": [
+  {
+   "n": "box-truck-liftgate-open.jpg",
+   "s": 375781,
+   "h1": "2172a6a7a7458a120cffd83736669375faf44d1b",
+   "d": 1787697366,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/box-truck-liftgate-open.jpg.webp"
+  },
+  {
+   "n": "plywood-shipping-crate-hinged.jpg",
+   "s": 349326,
+   "h1": "fce7b752752e0e1a02d46ac52e78277b45d78f78",
+   "d": 1787697366,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/plywood-shipping-crate-hinged.jpg.webp"
+  }
+ ]
+}

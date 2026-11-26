@@ -1,10 +1,20 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:14Z",
  "folder": "sporting-goods-stores",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 11,
+ "count": 12,
  "items": [
+  {
+   "n": "dicks-sporting-goods-cedar-park-storefront.jpg",
+   "s": 518563,
+   "h1": "20e572bee5a1f34c02a8b34fd746e32a4f9c07f9",
+   "d": 1788590187,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/dicks-sporting-goods-cedar-park-storefront.jpg.webp"
+  },
   {
    "n": "dicks-sporting-goods-interior-banners.jpg",
    "s": 445374,

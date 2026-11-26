@@ -1,10 +1,20 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:10Z",
  "folder": "marquee-lights",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 1,
+ "count": 2,
  "items": [
+  {
+   "n": "barn-marquee-letters.jpg",
+   "s": 379504,
+   "h1": "0ddf83530fd1a1a0a47903895a371908318f9851",
+   "d": 1787081638,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/barn-marquee-letters.jpg.webp"
+  },
   {
    "n": "lit-arrow-marquee-sign-wall.jpg",
    "s": 381416,
@@ -12,8 +22,8 @@
    "d": 1790994410,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/lit-arrow-marquee-sign-wall.jpg.webp"
+   "t": ".thumbs/lit-arrow-marquee-sign-wall.jpg.webp",
+   "e": 0
   }
  ]
 }

@@ -1,0 +1,29 @@
+{
+ "generated": "2026-11-26T22:35:15Z",
+ "folder": "storefronts",
+ "thumb_dir": ".thumbs",
+ "thumb_width": 480,
+ "count": 2,
+ "items": [
+  {
+   "n": "heb-plus-storefront-dusk.jpg",
+   "s": 490374,
+   "h1": "2a88fc99dbe5af9b8496280614692b97e353e222",
+   "d": 1787083799,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/heb-plus-storefront-dusk.jpg.webp"
+  },
+  {
+   "n": "office-depot-storefront.jpg",
+   "s": 461652,
+   "h1": "dd42e573c645c080234a72dbed1f97988cf00bec",
+   "d": 1788192399,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/office-depot-storefront.jpg.webp"
+  }
+ ]
+}

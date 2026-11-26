@@ -1,0 +1,69 @@
+{
+ "generated": "2026-11-26T22:35:07Z",
+ "folder": "blog-graphics",
+ "thumb_dir": ".thumbs",
+ "thumb_width": 480,
+ "count": 6,
+ "items": [
+  {
+   "n": "automatic-rule-loading-600x400.png",
+   "s": 104754,
+   "h1": "c854c7ae77e90f39834897114738625f94bdc760",
+   "d": 1785874729,
+   "w": 600,
+   "ht": 400,
+   "e": 0,
+   "t": ".thumbs/automatic-rule-loading-600x400.png.webp"
+  },
+  {
+   "n": "git-fork-600x400.png",
+   "s": 26622,
+   "h1": "ae4d43ab3e914538717f3db84e431953fe083ca5",
+   "d": 1785973927,
+   "w": 600,
+   "ht": 400,
+   "e": 0,
+   "t": ".thumbs/git-fork-600x400.png.webp"
+  },
+  {
+   "n": "reusable-markdown-ai-prompt-300x200.png",
+   "s": 49194,
+   "h1": "5f0823833f1fdc31198aeccfa2439cd04c179874",
+   "d": 1786481788,
+   "w": 300,
+   "ht": 200,
+   "e": 0,
+   "t": ".thumbs/reusable-markdown-ai-prompt-300x200.png.webp"
+  },
+  {
+   "n": "rmai-prompt-400x300.png",
+   "s": 58930,
+   "h1": "295265270e6b964582c466d245aefa7160fd3b5f",
+   "d": 1786481788,
+   "w": 400,
+   "ht": 300,
+   "e": 0,
+   "t": ".thumbs/rmai-prompt-400x300.png.webp"
+  },
+  {
+   "n": "time-series-inference-server-800x600.png",
+   "s": 72035,
+   "h1": "55b6446b03ce905493be96d3d7401a8480c6b225",
+   "d": 1787981527,
+   "w": 800,
+   "ht": 600,
+   "e": 0,
+   "t": ".thumbs/time-series-inference-server-800x600.png.webp"
+  },
+  {
+   "n": "wide-narrow-doe-400x300.png",
+   "s": 21479,
+   "h1": "bba93558fb64745ce60889f6e29a51e5b71cb169",
+   "d": 1787870975,
+   "w": 400,
+   "ht": 300,
+   "e": 0,
+   "t": ".thumbs/wide-narrow-doe-400x300.png.webp"
+  }
+ ]
+}

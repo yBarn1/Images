@@ -1,10 +1,20 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:14Z",
  "folder": "sports-bars",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 6,
+ "count": 8,
  "items": [
+  {
+   "n": "crossover-outdoor-bar.jpg",
+   "s": 408788,
+   "h1": "c602ae33d7269e4e74b0a92ac50f6fa9f82e3916",
+   "d": 1788192754,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/crossover-outdoor-bar.jpg.webp"
+  },
   {
    "n": "pond-hockey-club-hallway-exit-sign.jpg",
    "s": 504522,
@@ -64,6 +74,16 @@
    "ht": 1920,
    "t": ".thumbs/pond-marquee-letters-wall.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "the-pond-hockey-club-sign.jpg",
+   "s": 455270,
+   "h1": "9a2f405eb2e3f29db2bb6628f7cf889e41e139c8",
+   "d": 1787083799,
+   "w": 1500,
+   "ht": 1125,
+   "e": 0,
+   "t": ".thumbs/the-pond-hockey-club-sign.jpg.webp"
   }
  ]
 }

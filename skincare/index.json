@@ -1,9 +1,9 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:14Z",
  "folder": "skincare",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 3,
+ "count": 4,
  "items": [
   {
    "n": "cell-fusion-c-sunscreen-stick-box.jpg",
@@ -34,6 +34,16 @@
    "ht": 3024,
    "t": ".thumbs/green-bioforce-cream-tube-box.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "vanilla-cashmere-body-mist-backyard.jpg",
+   "s": 447417,
+   "h1": "79c53bfc0c2ef7486c3410d80d86de88360f8688",
+   "d": 1787697366,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/vanilla-cashmere-body-mist-backyard.jpg.webp"
   }
  ]
 }

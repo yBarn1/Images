@@ -1,0 +1,39 @@
+{
+ "generated": "2026-11-26T22:35:14Z",
+ "folder": "semiconductors",
+ "thumb_dir": ".thumbs",
+ "thumb_width": 480,
+ "count": 3,
+ "items": [
+  {
+   "n": "semiconductor-die-micrograph.png",
+   "s": 371566,
+   "h1": "1549bf83ce254f113cfed5e5641cd2b244486f4c",
+   "d": 1788902741,
+   "w": 355,
+   "ht": 396,
+   "e": 0,
+   "t": ".thumbs/semiconductor-die-micrograph.png.webp"
+  },
+  {
+   "n": "semiconductor-standard-cell-layout.png",
+   "s": 21162,
+   "h1": "7506a7ecc7e57f3ad5508e4510f45264ffd22044",
+   "d": 1788902741,
+   "w": 200,
+   "ht": 100,
+   "e": 0,
+   "t": ".thumbs/semiconductor-standard-cell-layout.png.webp"
+  },
+  {
+   "n": "semiconductor-wafer-dies-closeup.jpg",
+   "s": 23046,
+   "h1": "7fa1aa19b2212ce011fd1979a3f3b963f2a12521",
+   "d": 1788902741,
+   "w": 328,
+   "ht": 219,
+   "e": 0,
+   "t": ".thumbs/semiconductor-wafer-dies-closeup.jpg.webp"
+  }
+ ]
+}

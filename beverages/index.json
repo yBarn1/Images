@@ -1,10 +1,30 @@
 {
- "generated": "2026-10-03T02:27:01Z",
+ "generated": "2026-11-26T22:35:07Z",
  "folder": "beverages",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 1,
+ "count": 3,
  "items": [
+  {
+   "n": "diet-dr-pepper-3-liter-shelf.jpg",
+   "s": 392423,
+   "h1": "9c27474b7c4996f0fadba7ea2054e67e8f0a5f74",
+   "d": 1787697366,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/diet-dr-pepper-3-liter-shelf.jpg.webp"
+  },
+  {
+   "n": "diet-dr-pepper-bottles-shelf.jpg",
+   "s": 382535,
+   "h1": "d4102efc33b99a5646f93ff88112babc749c7213",
+   "d": 1787697366,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/diet-dr-pepper-bottles-shelf.jpg.webp"
+  },
   {
    "n": "smartwater-1l-bottles-shelf-brightened.jpg",
    "s": 511371,

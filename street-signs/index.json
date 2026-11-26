@@ -1,9 +1,9 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:15Z",
  "folder": "street-signs",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 8,
+ "count": 15,
  "items": [
   {
    "n": "buggy-whip-sandstone-yield-sign.jpg",
@@ -56,6 +56,26 @@
    "e": 0
   },
   {
+   "n": "prairie-crossroads-stop-sign.jpg",
+   "s": 377139,
+   "h1": "52e280e0bf8cc6fd626f3d8805972f03e47c55b7",
+   "d": 1786218042,
+   "w": 2000,
+   "ht": 1420,
+   "e": 0,
+   "t": ".thumbs/prairie-crossroads-stop-sign.jpg.webp"
+  },
+  {
+   "n": "roundabout-warning-sign-street-view.jpg",
+   "s": 489810,
+   "h1": "64419e7223151fe093d28632bceaa87b1c970c94",
+   "d": 1788192399,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/roundabout-warning-sign-street-view.jpg.webp"
+  },
+  {
    "n": "roundabout-warning-sign-street.jpg",
    "s": 522243,
    "h1": "226695165fcb4c1be5884f3841b04dee98046b6e",
@@ -64,6 +84,26 @@
    "ht": 1512,
    "t": ".thumbs/roundabout-warning-sign-street.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "roundabout-warning-sign.jpg",
+   "s": 425968,
+   "h1": "dfcfe9df096a9332292a7f0c5e89b8367e282e00",
+   "d": 1788192399,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/roundabout-warning-sign.jpg.webp"
+  },
+  {
+   "n": "speed-limit-25-residential-street.jpg",
+   "s": 496382,
+   "h1": "db540dc88415d7f809e0428bca9818e383f04683",
+   "d": 1788201603,
+   "w": 1500,
+   "ht": 1125,
+   "e": 0,
+   "t": ".thumbs/speed-limit-25-residential-street.jpg.webp"
   },
   {
    "n": "speed-limit-25-sign-residential-street.jpg",
@@ -84,6 +124,36 @@
    "ht": 1512,
    "t": ".thumbs/speed-limit-25-sign-tree-lined-street.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "stop-sign-office-park-sidewalk.jpg",
+   "s": 488725,
+   "h1": "ac17798642f25e5665a1030075520add01524760",
+   "d": 1788192754,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/stop-sign-office-park-sidewalk.jpg.webp"
+  },
+  {
+   "n": "stop-sign-office-park.jpg",
+   "s": 470978,
+   "h1": "281a5538e9a5ec9dc47cb3ce8cd6b8029013727f",
+   "d": 1788192754,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/stop-sign-office-park.jpg.webp"
+  },
+  {
+   "n": "welcome-to-colorful-colorado.jpg",
+   "s": 411680,
+   "h1": "efa5dff7158cfe834ca673a64dfc3528dea8432b",
+   "d": 1786153826,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/welcome-to-colorful-colorado.jpg.webp"
   }
  ]
 }

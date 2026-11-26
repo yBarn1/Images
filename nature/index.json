@@ -1,10 +1,30 @@
 {
- "generated": "2026-10-03T02:27:02Z",
+ "generated": "2026-11-26T22:35:10Z",
  "folder": "nature",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 1,
+ "count": 3,
  "items": [
+  {
+   "n": "dandelion-seeds-backlit.jpg",
+   "s": 215926,
+   "h1": "5eced63d040c3548d09617de5cb9570ccb801687",
+   "d": 1786507200,
+   "w": 1024,
+   "ht": 1024,
+   "e": 0,
+   "t": ".thumbs/dandelion-seeds-backlit.jpg.webp"
+  },
+  {
+   "n": "four-seasons-tree.webp",
+   "s": 379314,
+   "h1": "95e474ef33243695541190abd4336958819c13a6",
+   "d": 1786507419,
+   "w": 1024,
+   "ht": 1024,
+   "e": 0,
+   "t": ".thumbs/four-seasons-tree.webp.webp"
+  },
   {
    "n": "wet-grass-closeup-dew-drops.jpg",
    "s": 498084,

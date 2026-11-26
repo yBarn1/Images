@@ -1,0 +1,59 @@
+{
+ "generated": "2026-11-26T22:35:12Z",
+ "folder": "pools",
+ "thumb_dir": ".thumbs",
+ "thumb_width": 480,
+ "count": 5,
+ "items": [
+  {
+   "n": "anderson-mill-pool-lap-lanes.jpg",
+   "s": 440841,
+   "h1": "b9d3f2454883bf90e54dd4d9b8eb34675e7abfc6",
+   "d": 1787093774,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/anderson-mill-pool-lap-lanes.jpg.webp"
+  },
+  {
+   "n": "bondi-icebergs-ocean-pool.webp",
+   "s": 118598,
+   "h1": "d5b0be3579ae64a738a4279298269cc0a7deff49",
+   "d": 1788719919,
+   "w": 765,
+   "ht": 574,
+   "e": 0,
+   "t": ".thumbs/bondi-icebergs-ocean-pool.webp.webp"
+  },
+  {
+   "n": "georgetown-resort-pool-ledge-loungers.jpg",
+   "s": 426349,
+   "h1": "854cd79b6a180be8a8081d7c241e24d9e0ad4f81",
+   "d": 1786798546,
+   "w": 2000,
+   "ht": 1125,
+   "e": 0,
+   "t": ".thumbs/georgetown-resort-pool-ledge-loungers.jpg.webp"
+  },
+  {
+   "n": "georgetown-resort-pool-umbrella-patio.jpg",
+   "s": 411023,
+   "h1": "59cdf8e096c64d54a78ffa5f7a4863641ed496e5",
+   "d": 1786798546,
+   "w": 2000,
+   "ht": 900,
+   "e": 0,
+   "t": ".thumbs/georgetown-resort-pool-umbrella-patio.jpg.webp"
+  },
+  {
+   "n": "notre-dame-de-grace-sports-centre-pool.jpg",
+   "s": 474102,
+   "h1": "de90ab544f185a32409e3e73b6a38439bfae414e",
+   "d": 1788720093,
+   "w": 2000,
+   "ht": 1500,
+   "e": 0,
+   "t": ".thumbs/notre-dame-de-grace-sports-centre-pool.jpg.webp"
+  }
+ ]
+}
