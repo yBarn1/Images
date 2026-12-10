@@ -1,10 +1,20 @@
 {
- "generated": "2026-12-10T20:07:37Z",
+ "generated": "2026-12-10T20:20:30Z",
  "folder": "restaurants",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 11,
+ "count": 12,
  "items": [
+  {
+   "n": "gourmet-square-buffet-counter-chefs.jpg",
+   "s": 435998,
+   "h1": "d396c0513f6d10751f763cd2d1fbc72d6e7f5b5a",
+   "d": 1796934013,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/gourmet-square-buffet-counter-chefs.jpg.webp"
+  },
   {
    "n": "in-n-out-cedar-park-corner-patio.jpg",
    "s": 514171,
@@ -52,8 +62,8 @@
    "d": 1796932963,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/in-n-out-cedar-park-side-entrance.jpg.webp"
+   "t": ".thumbs/in-n-out-cedar-park-side-entrance.jpg.webp",
+   "e": 0
   },
   {
    "n": "in-n-out-cedar-park-sign-closeup.jpg",
@@ -62,8 +72,8 @@
    "d": 1796932954,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/in-n-out-cedar-park-sign-closeup.jpg.webp"
+   "t": ".thumbs/in-n-out-cedar-park-sign-closeup.jpg.webp",
+   "e": 0
   },
   {
    "n": "in-n-out-cedar-park-sign.jpg",

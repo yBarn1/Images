@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:07:38Z",
+ "generated": "2026-12-10T20:20:30Z",
  "folder": "sporting-goods-stores",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1796932994,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/bauer-fitlab-skate-wall-display.jpg.webp"
+   "t": ".thumbs/bauer-fitlab-skate-wall-display.jpg.webp",
+   "e": 0
   },
   {
    "n": "bauer-vapor-hockey-skate-display.jpg",
@@ -22,8 +22,8 @@
    "d": 1796932991,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/bauer-vapor-hockey-skate-display.jpg.webp"
+   "t": ".thumbs/bauer-vapor-hockey-skate-display.jpg.webp",
+   "e": 0
   },
   {
    "n": "dicks-sporting-goods-cedar-park-storefront.jpg",
@@ -152,8 +152,8 @@
    "d": 1796932996,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/warrior-ccm-hockey-bags-shelf.jpg.webp"
+   "t": ".thumbs/warrior-ccm-hockey-bags-shelf.jpg.webp",
+   "e": 0
   }
  ]
 }

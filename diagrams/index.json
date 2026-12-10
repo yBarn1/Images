@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:07:35Z",
+ "generated": "2026-12-10T20:20:29Z",
  "folder": "diagrams",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -122,8 +122,8 @@
    "d": 1796933002,
    "w": 1536,
    "ht": 2048,
-   "e": 0,
-   "t": ".thumbs/silicon-hills-austin-tech-map-poster.jpg.webp"
+   "t": ".thumbs/silicon-hills-austin-tech-map-poster.jpg.webp",
+   "e": 0
   },
   {
    "n": "time-series-decomposition-components.webp",
