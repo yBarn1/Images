@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:12Z",
+ "generated": "2026-12-10T20:07:37Z",
  "folder": "pools",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1787093774,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/anderson-mill-pool-lap-lanes.jpg.webp"
+   "t": ".thumbs/anderson-mill-pool-lap-lanes.jpg.webp",
+   "e": 0
   },
   {
    "n": "bondi-icebergs-ocean-pool.webp",
@@ -22,8 +22,8 @@
    "d": 1788719919,
    "w": 765,
    "ht": 574,
-   "e": 0,
-   "t": ".thumbs/bondi-icebergs-ocean-pool.webp.webp"
+   "t": ".thumbs/bondi-icebergs-ocean-pool.webp.webp",
+   "e": 0
   },
   {
    "n": "georgetown-resort-pool-ledge-loungers.jpg",
@@ -32,8 +32,8 @@
    "d": 1786798546,
    "w": 2000,
    "ht": 1125,
-   "e": 0,
-   "t": ".thumbs/georgetown-resort-pool-ledge-loungers.jpg.webp"
+   "t": ".thumbs/georgetown-resort-pool-ledge-loungers.jpg.webp",
+   "e": 0
   },
   {
    "n": "georgetown-resort-pool-umbrella-patio.jpg",
@@ -42,8 +42,8 @@
    "d": 1786798546,
    "w": 2000,
    "ht": 900,
-   "e": 0,
-   "t": ".thumbs/georgetown-resort-pool-umbrella-patio.jpg.webp"
+   "t": ".thumbs/georgetown-resort-pool-umbrella-patio.jpg.webp",
+   "e": 0
   },
   {
    "n": "notre-dame-de-grace-sports-centre-pool.jpg",
@@ -52,8 +52,8 @@
    "d": 1788720093,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/notre-dame-de-grace-sports-centre-pool.jpg.webp"
+   "t": ".thumbs/notre-dame-de-grace-sports-centre-pool.jpg.webp",
+   "e": 0
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-26T22:35:09Z",
+ "generated": "2026-12-10T20:07:37Z",
  "folder": "ice-rinks",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 11,
+ "count": 14,
  "items": [
   {
    "n": "apex-ice-arena-exterior.jpg",
@@ -12,8 +12,8 @@
    "d": 1786486892,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/apex-ice-arena-exterior.jpg.webp"
+   "t": ".thumbs/apex-ice-arena-exterior.jpg.webp",
+   "e": 0
   },
   {
    "n": "apex-ice-arena-rink.jpg",
@@ -22,8 +22,8 @@
    "d": 1786498727,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/apex-ice-arena-rink.jpg.webp"
+   "t": ".thumbs/apex-ice-arena-rink.jpg.webp",
+   "e": 0
   },
   {
    "n": "crossover-amha-texas-wall-sign.jpg",
@@ -32,8 +32,38 @@
    "d": 1788192965,
    "w": 2000,
    "ht": 1500,
+   "t": ".thumbs/crossover-amha-texas-wall-sign.jpg.webp",
+   "e": 0
+  },
+  {
+   "n": "crossover-complex-exterior-evening.jpg",
+   "s": 481618,
+   "h1": "11a937496ffa03ad3e44d32b8779701ff242aa88",
+   "d": 1796932939,
+   "w": 2560,
+   "ht": 1920,
    "e": 0,
-   "t": ".thumbs/crossover-amha-texas-wall-sign.jpg.webp"
+   "t": ".thumbs/crossover-complex-exterior-evening.jpg.webp"
+  },
+  {
+   "n": "crossover-complex-exterior-trees-car.jpg",
+   "s": 485815,
+   "h1": "1b981e67b1b8b67dc8fb6586e77c48f3f2ddcc45",
+   "d": 1796932944,
+   "w": 2048,
+   "ht": 1536,
+   "e": 0,
+   "t": ".thumbs/crossover-complex-exterior-trees-car.jpg.webp"
+  },
+  {
+   "n": "crossover-facility-exit-door.jpg",
+   "s": 494239,
+   "h1": "f533033adf8e6e9e4b768953f6537821c76d42ae",
+   "d": 1796932946,
+   "w": 2048,
+   "ht": 1536,
+   "e": 0,
+   "t": ".thumbs/crossover-facility-exit-door.jpg.webp"
   },
   {
    "n": "crossover-ice-rink-hockey-practice.jpg",
@@ -42,8 +72,8 @@
    "d": 1788192754,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/crossover-ice-rink-hockey-practice.jpg.webp"
+   "t": ".thumbs/crossover-ice-rink-hockey-practice.jpg.webp",
+   "e": 0
   },
   {
    "n": "crossover-lobby-amha-texas-wall-sign.jpg",
@@ -52,8 +82,8 @@
    "d": 1788192965,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/crossover-lobby-amha-texas-wall-sign.jpg.webp"
+   "t": ".thumbs/crossover-lobby-amha-texas-wall-sign.jpg.webp",
+   "e": 0
   },
   {
    "n": "crossover-stairwell.jpg",
@@ -62,8 +92,8 @@
    "d": 1788192754,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/crossover-stairwell.jpg.webp"
+   "t": ".thumbs/crossover-stairwell.jpg.webp",
+   "e": 0
   },
   {
    "n": "empty-ice-rink-wide-view.jpg",
@@ -82,8 +112,8 @@
    "d": 1787081638,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/fieldhouse-ice-rink-public-skate.jpg.webp"
+   "t": ".thumbs/fieldhouse-ice-rink-public-skate.jpg.webp",
+   "e": 0
   },
   {
    "n": "hockey-rink-empty-ice.jpg",
@@ -92,8 +122,8 @@
    "d": 1787083799,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/hockey-rink-empty-ice.jpg.webp"
+   "t": ".thumbs/hockey-rink-empty-ice.jpg.webp",
+   "e": 0
   },
   {
    "n": "ice-field-facility-entrance-hallway.jpg",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:07Z",
+ "generated": "2026-12-10T20:07:34Z",
  "folder": "blog-graphics",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1785874729,
    "w": 600,
    "ht": 400,
-   "e": 0,
-   "t": ".thumbs/automatic-rule-loading-600x400.png.webp"
+   "t": ".thumbs/automatic-rule-loading-600x400.png.webp",
+   "e": 0
   },
   {
    "n": "git-fork-600x400.png",
@@ -22,8 +22,8 @@
    "d": 1785973927,
    "w": 600,
    "ht": 400,
-   "e": 0,
-   "t": ".thumbs/git-fork-600x400.png.webp"
+   "t": ".thumbs/git-fork-600x400.png.webp",
+   "e": 0
   },
   {
    "n": "reusable-markdown-ai-prompt-300x200.png",
@@ -32,8 +32,8 @@
    "d": 1786481788,
    "w": 300,
    "ht": 200,
-   "e": 0,
-   "t": ".thumbs/reusable-markdown-ai-prompt-300x200.png.webp"
+   "t": ".thumbs/reusable-markdown-ai-prompt-300x200.png.webp",
+   "e": 0
   },
   {
    "n": "rmai-prompt-400x300.png",
@@ -42,8 +42,8 @@
    "d": 1786481788,
    "w": 400,
    "ht": 300,
-   "e": 0,
-   "t": ".thumbs/rmai-prompt-400x300.png.webp"
+   "t": ".thumbs/rmai-prompt-400x300.png.webp",
+   "e": 0
   },
   {
    "n": "time-series-inference-server-800x600.png",
@@ -52,8 +52,8 @@
    "d": 1787981527,
    "w": 800,
    "ht": 600,
-   "e": 0,
-   "t": ".thumbs/time-series-inference-server-800x600.png.webp"
+   "t": ".thumbs/time-series-inference-server-800x600.png.webp",
+   "e": 0
   },
   {
    "n": "wide-narrow-doe-400x300.png",
@@ -62,8 +62,8 @@
    "d": 1787870975,
    "w": 400,
    "ht": 300,
-   "e": 0,
-   "t": ".thumbs/wide-narrow-doe-400x300.png.webp"
+   "t": ".thumbs/wide-narrow-doe-400x300.png.webp",
+   "e": 0
   }
  ]
 }

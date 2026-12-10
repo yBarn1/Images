@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-26T22:35:14Z",
+ "generated": "2026-12-10T20:07:38Z",
  "folder": "shipping",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 2,
+ "count": 3,
  "items": [
   {
    "n": "box-truck-liftgate-open.jpg",
@@ -12,8 +12,8 @@
    "d": 1787697366,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/box-truck-liftgate-open.jpg.webp"
+   "t": ".thumbs/box-truck-liftgate-open.jpg.webp",
+   "e": 0
   },
   {
    "n": "plywood-shipping-crate-hinged.jpg",
@@ -22,8 +22,18 @@
    "d": 1787697366,
    "w": 2000,
    "ht": 1500,
+   "t": ".thumbs/plywood-shipping-crate-hinged.jpg.webp",
+   "e": 0
+  },
+  {
+   "n": "ups-store-lobby-exit-door-view.jpg",
+   "s": 486287,
+   "h1": "be093f409f488e2138f2cfdb06e946d7c3d8a048",
+   "d": 1796932941,
+   "w": 2560,
+   "ht": 1920,
    "e": 0,
-   "t": ".thumbs/plywood-shipping-crate-hinged.jpg.webp"
+   "t": ".thumbs/ups-store-lobby-exit-door-view.jpg.webp"
   }
  ]
 }

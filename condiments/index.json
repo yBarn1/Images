@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:07Z",
+ "generated": "2026-12-10T20:07:35Z",
  "folder": "condiments",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1788468506,
    "w": 2000,
    "ht": 1333,
-   "e": 0,
-   "t": ".thumbs/sunchang-doenjang-tub-lid.jpg.webp"
+   "t": ".thumbs/sunchang-doenjang-tub-lid.jpg.webp",
+   "e": 0
   },
   {
    "n": "sunchang-doenjang-tub.jpg",
@@ -22,8 +22,8 @@
    "d": 1788382727,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/sunchang-doenjang-tub.jpg.webp"
+   "t": ".thumbs/sunchang-doenjang-tub.jpg.webp",
+   "e": 0
   },
   {
    "n": "yamajirushi-awase-miso-package.jpg",
@@ -32,8 +32,8 @@
    "d": 1788192399,
    "w": 1000,
    "ht": 750,
-   "e": 0,
-   "t": ".thumbs/yamajirushi-awase-miso-package.jpg.webp"
+   "t": ".thumbs/yamajirushi-awase-miso-package.jpg.webp",
+   "e": 0
   }
  ]
 }

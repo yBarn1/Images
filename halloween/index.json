@@ -1,10 +1,90 @@
 {
- "generated": "2026-11-26T22:35:08Z",
+ "generated": "2026-12-10T20:07:37Z",
  "folder": "halloween",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 8,
+ "count": 18,
  "items": [
+  {
+   "n": "day-of-the-dead-altar-retablo-display.jpg",
+   "s": 512609,
+   "h1": "fd16ae22f334857c60b4fb10b79ff915bcd6e50d",
+   "d": 1796932970,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/day-of-the-dead-altar-retablo-display.jpg.webp"
+  },
+  {
+   "n": "day-of-the-dead-couple-figurines-display.jpg",
+   "s": 511001,
+   "h1": "53c32ef93886528bd55702367cbeba322faf5ffc",
+   "d": 1796932972,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/day-of-the-dead-couple-figurines-display.jpg.webp"
+  },
+  {
+   "n": "day-of-the-dead-dog-figurines-butterflies.jpg",
+   "s": 463937,
+   "h1": "c21855da322b02a5f965a013d75160ff710c150d",
+   "d": 1796932976,
+   "w": 4032,
+   "ht": 3024,
+   "e": 0,
+   "t": ".thumbs/day-of-the-dead-dog-figurines-butterflies.jpg.webp"
+  },
+  {
+   "n": "day-of-the-dead-figurine-fan-dancer.jpg",
+   "s": 497974,
+   "h1": "c63ab7b9411eeb4a6dc10b45c91b75b2800fb667",
+   "d": 1796932968,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/day-of-the-dead-figurine-fan-dancer.jpg.webp"
+  },
+  {
+   "n": "day-of-the-dead-figurines-dancers-shelf.jpg",
+   "s": 464521,
+   "h1": "70d1efd4995781640b38514a1f2e65be27087a47",
+   "d": 1796932966,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/day-of-the-dead-figurines-dancers-shelf.jpg.webp"
+  },
+  {
+   "n": "diy-halloween-tombstones-front-yard.jpg",
+   "s": 505851,
+   "h1": "f51acbbd36782f003bcac98f08a3514637976e71",
+   "d": 1796933035,
+   "w": 1600,
+   "ht": 1200,
+   "e": 0,
+   "t": ".thumbs/diy-halloween-tombstones-front-yard.jpg.webp"
+  },
+  {
+   "n": "giant-skeleton-yard-decoration-house.jpg",
+   "s": 502591,
+   "h1": "dc932cba2d1b259c96c21da77ef50b45893cc78a",
+   "d": 1796933029,
+   "w": 2048,
+   "ht": 1536,
+   "e": 0,
+   "t": ".thumbs/giant-skeleton-yard-decoration-house.jpg.webp"
+  },
+  {
+   "n": "heb-pumpkin-display-vintage-truck.jpg",
+   "s": 513882,
+   "h1": "ce9acdf988d576ebd3a1488900f21dae17a03fee",
+   "d": 1796933007,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/heb-pumpkin-display-vintage-truck.jpg.webp"
+  },
   {
    "n": "jack-o-lantern-buckets-store-shelf.jpg",
    "s": 468545,
@@ -56,6 +136,16 @@
    "e": 0
   },
   {
+   "n": "nightmare-before-christmas-jack-sally-dolls.jpg",
+   "s": 503619,
+   "h1": "3f7792808662dffe338e9b85a5baadb87fff87cb",
+   "d": 1796932978,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/nightmare-before-christmas-jack-sally-dolls.jpg.webp"
+  },
+  {
    "n": "pumpkin-buckets-cowboy-hats.jpg",
    "s": 496034,
    "h1": "a6191633a0d95cc878123f00e89e84300cd8a4c3",
@@ -84,6 +174,16 @@
    "ht": 1500,
    "t": ".thumbs/reeses-peanut-butter-pumpkins-candy.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "skeleton-sitting-outdoor-chair-decoration.jpg",
+   "s": 512449,
+   "h1": "f35adfa9e218640dad021686723316a0b73cc539",
+   "d": 1796933009,
+   "w": 1600,
+   "ht": 1200,
+   "e": 0,
+   "t": ".thumbs/skeleton-sitting-outdoor-chair-decoration.jpg.webp"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-26T22:35:08Z",
+ "generated": "2026-12-10T20:07:35Z",
  "folder": "diagrams",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 16,
+ "count": 17,
  "items": [
   {
    "n": "airline-passengers-actual-vs-predicted.png",
@@ -12,8 +12,8 @@
    "d": 1788902682,
    "w": 1631,
    "ht": 988,
-   "e": 0,
-   "t": ".thumbs/airline-passengers-actual-vs-predicted.png.webp"
+   "t": ".thumbs/airline-passengers-actual-vs-predicted.png.webp",
+   "e": 0
   },
   {
    "n": "anomaly-detection-peaks-troughs-sketch.png",
@@ -22,8 +22,8 @@
    "d": 1788902682,
    "w": 999,
    "ht": 666,
-   "e": 0,
-   "t": ".thumbs/anomaly-detection-peaks-troughs-sketch.png.webp"
+   "t": ".thumbs/anomaly-detection-peaks-troughs-sketch.png.webp",
+   "e": 0
   },
   {
    "n": "bayes-theorem-formula.png",
@@ -42,8 +42,8 @@
    "d": 1788902682,
    "w": 2000,
    "ht": 770,
-   "e": 0,
-   "t": ".thumbs/box-plot-anatomy-diagram.jpg.webp"
+   "t": ".thumbs/box-plot-anatomy-diagram.jpg.webp",
+   "e": 0
   },
   {
    "n": "concordance-correlation-coefficient-formula.png",
@@ -52,8 +52,8 @@
    "d": 1788902682,
    "w": 600,
    "ht": 400,
-   "e": 0,
-   "t": ".thumbs/concordance-correlation-coefficient-formula.png.webp"
+   "t": ".thumbs/concordance-correlation-coefficient-formula.png.webp",
+   "e": 0
   },
   {
    "n": "mean-variance-and-agreement-metrics-for-regression.png",
@@ -62,8 +62,8 @@
    "d": 1787242533,
    "w": 600,
    "ht": 400,
-   "e": 0,
-   "t": ".thumbs/mean-variance-and-agreement-metrics-for-regression.png.webp"
+   "t": ".thumbs/mean-variance-and-agreement-metrics-for-regression.png.webp",
+   "e": 0
   },
   {
    "n": "medallion-architecture-bronze-silver-gold.png",
@@ -72,8 +72,8 @@
    "d": 1788902682,
    "w": 900,
    "ht": 600,
-   "e": 0,
-   "t": ".thumbs/medallion-architecture-bronze-silver-gold.png.webp"
+   "t": ".thumbs/medallion-architecture-bronze-silver-gold.png.webp",
+   "e": 0
   },
   {
    "n": "one-hot-encoding-diagram.png",
@@ -82,8 +82,8 @@
    "d": 1788902682,
    "w": 400,
    "ht": 300,
-   "e": 0,
-   "t": ".thumbs/one-hot-encoding-diagram.png.webp"
+   "t": ".thumbs/one-hot-encoding-diagram.png.webp",
+   "e": 0
   },
   {
    "n": "prefect-orchestrator.png",
@@ -102,8 +102,8 @@
    "d": 1788800953,
    "w": 1600,
    "ht": 1200,
-   "e": 0,
-   "t": ".thumbs/red-chairs-long-data.webp.webp"
+   "t": ".thumbs/red-chairs-long-data.webp.webp",
+   "e": 0
   },
   {
    "n": "red-chairs-wide-data.webp",
@@ -112,8 +112,18 @@
    "d": 1788801376,
    "w": 1600,
    "ht": 1200,
+   "t": ".thumbs/red-chairs-wide-data.webp.webp",
+   "e": 0
+  },
+  {
+   "n": "silicon-hills-austin-tech-map-poster.jpg",
+   "s": 521303,
+   "h1": "384e5fa81137455dfe14ee9ca174e342fc49424f",
+   "d": 1796933002,
+   "w": 1536,
+   "ht": 2048,
    "e": 0,
-   "t": ".thumbs/red-chairs-wide-data.webp.webp"
+   "t": ".thumbs/silicon-hills-austin-tech-map-poster.jpg.webp"
   },
   {
    "n": "time-series-decomposition-components.webp",
@@ -122,8 +132,8 @@
    "d": 1788902682,
    "w": 1247,
    "ht": 1407,
-   "e": 0,
-   "t": ".thumbs/time-series-decomposition-components.webp.webp"
+   "t": ".thumbs/time-series-decomposition-components.webp.webp",
+   "e": 0
   },
   {
    "n": "variance-components-coefficient-of-determination-r2.png",
@@ -132,8 +142,8 @@
    "d": 1787237768,
    "w": 300,
    "ht": 200,
-   "e": 0,
-   "t": ".thumbs/variance-components-coefficient-of-determination-r2.png.webp"
+   "t": ".thumbs/variance-components-coefficient-of-determination-r2.png.webp",
+   "e": 0
   },
   {
    "n": "zernike-modes-ascii-grid.png",
@@ -142,8 +152,8 @@
    "d": 1788902682,
    "w": 800,
    "ht": 800,
-   "e": 0,
-   "t": ".thumbs/zernike-modes-ascii-grid.png.webp"
+   "t": ".thumbs/zernike-modes-ascii-grid.png.webp",
+   "e": 0
   },
   {
    "n": "zernike-pyramid-noll-1200x800.png",
@@ -152,8 +162,8 @@
    "d": 1786507258,
    "w": 1200,
    "ht": 800,
-   "e": 0,
-   "t": ".thumbs/zernike-pyramid-noll-1200x800.png.webp"
+   "t": ".thumbs/zernike-pyramid-noll-1200x800.png.webp",
+   "e": 0
   },
   {
    "n": "zernike-pyramid-noll-800x800.png",
@@ -162,8 +172,8 @@
    "d": 1786507258,
    "w": 800,
    "ht": 800,
-   "e": 0,
-   "t": ".thumbs/zernike-pyramid-noll-800x800.png.webp"
+   "t": ".thumbs/zernike-pyramid-noll-800x800.png.webp",
+   "e": 0
   }
  ]
 }

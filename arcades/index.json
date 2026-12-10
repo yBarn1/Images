@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-26T22:35:07Z",
+ "generated": "2026-12-10T20:07:34Z",
  "folder": "arcades",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 7,
+ "count": 8,
  "items": [
   {
    "n": "arcade-claw-machines-row-duck-locker.jpg",
@@ -44,6 +44,16 @@
    "ht": 1920,
    "t": ".thumbs/duck-locker-machine-lit-sign.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "fieldhouse-arcade-hallway-seating-area.jpg",
+   "s": 524260,
+   "h1": "d80fdae727ad87e22a0272dbb54b7c72ff989fea",
+   "d": 1796933000,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/fieldhouse-arcade-hallway-seating-area.jpg.webp"
   },
   {
    "n": "halo-fireteam-raven-arcade-screen.jpg",

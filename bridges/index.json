@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:07Z",
+ "generated": "2026-12-10T20:07:35Z",
  "folder": "bridges",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1785929553,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/incheon-bridge-sunset.jpg.webp"
+   "t": ".thumbs/incheon-bridge-sunset.jpg.webp",
+   "e": 0
   },
   {
    "n": "margaret-hunt-hill-bridge-dallas.jpg",
@@ -22,8 +22,8 @@
    "d": 1786798737,
    "w": 800,
    "ht": 600,
-   "e": 0,
-   "t": ".thumbs/margaret-hunt-hill-bridge-dallas.jpg.webp"
+   "t": ".thumbs/margaret-hunt-hill-bridge-dallas.jpg.webp",
+   "e": 0
   },
   {
    "n": "margaret-hunt-hill-bridge-dallas.webp",
@@ -32,8 +32,8 @@
    "d": 1786798356,
    "w": 800,
    "ht": 600,
-   "e": 0,
-   "t": ".thumbs/margaret-hunt-hill-bridge-dallas.webp.webp"
+   "t": ".thumbs/margaret-hunt-hill-bridge-dallas.webp.webp",
+   "e": 0
   }
  ]
 }

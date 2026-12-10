@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-26T22:35:15Z",
+ "generated": "2026-12-10T20:07:39Z",
  "folder": "wildlife",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 4,
+ "count": 5,
  "items": [
   {
    "n": "green-anole-lizard-climbing-leaf.jpg",
@@ -44,6 +44,16 @@
    "ht": 1920,
    "t": ".thumbs/squirrel-resting-near-potted-plant.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "squirrel-stretched-out-near-potted-plant.jpg",
+   "s": 481651,
+   "h1": "27b01e9a1696e288472940ffab508a1e70866edf",
+   "d": 1796932937,
+   "w": 4032,
+   "ht": 3024,
+   "e": 0,
+   "t": ".thumbs/squirrel-stretched-out-near-potted-plant.jpg.webp"
   }
  ]
 }

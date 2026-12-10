@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:07Z",
+ "generated": "2026-12-10T20:07:35Z",
  "folder": "buildings",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1786153778,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/freedom-school-building.jpg.webp"
+   "t": ".thumbs/freedom-school-building.jpg.webp",
+   "e": 0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:12Z",
+ "generated": "2026-12-10T20:07:37Z",
  "folder": "portraits",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1788058143,
    "w": 400,
    "ht": 300,
-   "e": 0,
-   "t": ".thumbs/claude-shannon-father-of-the-information-age-400x300.jpg.webp"
+   "t": ".thumbs/claude-shannon-father-of-the-information-age-400x300.jpg.webp",
+   "e": 0
   },
   {
    "n": "claude-shannon-father-of-the-information-age.jpg",
@@ -22,8 +22,8 @@
    "d": 1788058143,
    "w": 1303,
    "ht": 2000,
-   "e": 0,
-   "t": ".thumbs/claude-shannon-father-of-the-information-age.jpg.webp"
+   "t": ".thumbs/claude-shannon-father-of-the-information-age.jpg.webp",
+   "e": 0
   },
   {
    "n": "john-larry-kelly-jr-kelly-criterion-400x300.jpg",
@@ -32,8 +32,8 @@
    "d": 1788117176,
    "w": 400,
    "ht": 300,
-   "e": 0,
-   "t": ".thumbs/john-larry-kelly-jr-kelly-criterion-400x300.jpg.webp"
+   "t": ".thumbs/john-larry-kelly-jr-kelly-criterion-400x300.jpg.webp",
+   "e": 0
   },
   {
    "n": "john-larry-kelly-jr-kelly-criterion.jpg",
@@ -42,8 +42,8 @@
    "d": 1788074448,
    "w": 198,
    "ht": 246,
-   "e": 0,
-   "t": ".thumbs/john-larry-kelly-jr-kelly-criterion.jpg.webp"
+   "t": ".thumbs/john-larry-kelly-jr-kelly-criterion.jpg.webp",
+   "e": 0
   }
  ]
 }

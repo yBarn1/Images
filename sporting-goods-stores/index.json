@@ -1,10 +1,30 @@
 {
- "generated": "2026-11-26T22:35:14Z",
+ "generated": "2026-12-10T20:07:38Z",
  "folder": "sporting-goods-stores",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 12,
+ "count": 15,
  "items": [
+  {
+   "n": "bauer-fitlab-skate-wall-display.jpg",
+   "s": 442537,
+   "h1": "b1e81ce6fcd421a24d96254c7b9d562baaa55fc7",
+   "d": 1796932994,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/bauer-fitlab-skate-wall-display.jpg.webp"
+  },
+  {
+   "n": "bauer-vapor-hockey-skate-display.jpg",
+   "s": 444980,
+   "h1": "50271845e3b852c4eab11b9535d0a49e3c9bbd64",
+   "d": 1796932991,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/bauer-vapor-hockey-skate-display.jpg.webp"
+  },
   {
    "n": "dicks-sporting-goods-cedar-park-storefront.jpg",
    "s": 518563,
@@ -12,8 +32,8 @@
    "d": 1788590187,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/dicks-sporting-goods-cedar-park-storefront.jpg.webp"
+   "t": ".thumbs/dicks-sporting-goods-cedar-park-storefront.jpg.webp",
+   "e": 0
   },
   {
    "n": "dicks-sporting-goods-interior-banners.jpg",
@@ -124,6 +144,16 @@
    "ht": 1536,
    "t": ".thumbs/texas-dicks-backdrop-mural.jpg.webp",
    "e": 0
+  },
+  {
+   "n": "warrior-ccm-hockey-bags-shelf.jpg",
+   "s": 474562,
+   "h1": "5ed8bbcf3569b5f392f0f705387a489023b290aa",
+   "d": 1796932996,
+   "w": 2560,
+   "ht": 1920,
+   "e": 0,
+   "t": ".thumbs/warrior-ccm-hockey-bags-shelf.jpg.webp"
   }
  ]
 }

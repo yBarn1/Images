@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:35:10Z",
+ "generated": "2026-12-10T20:07:37Z",
  "folder": "landscapes",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1786507323,
    "w": 1536,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/acacia-tree-dune-sunset.webp.webp"
+   "t": ".thumbs/acacia-tree-dune-sunset.webp.webp",
+   "e": 0
   },
   {
    "n": "crowded-beach-umbrellas.webp",
@@ -22,8 +22,8 @@
    "d": 1786507200,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/crowded-beach-umbrellas.webp.webp"
+   "t": ".thumbs/crowded-beach-umbrellas.webp.webp",
+   "e": 0
   },
   {
    "n": "dog-sled-team-blizzard.webp",
@@ -32,8 +32,8 @@
    "d": 1786507200,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/dog-sled-team-blizzard.webp.webp"
+   "t": ".thumbs/dog-sled-team-blizzard.webp.webp",
+   "e": 0
   },
   {
    "n": "grand-piano-salt-flat-sunset.webp",
@@ -42,8 +42,8 @@
    "d": 1786507200,
    "w": 1376,
    "ht": 768,
-   "e": 0,
-   "t": ".thumbs/grand-piano-salt-flat-sunset.webp.webp"
+   "t": ".thumbs/grand-piano-salt-flat-sunset.webp.webp",
+   "e": 0
   },
   {
    "n": "great-blue-hole-aerial.jpg",
@@ -52,8 +52,8 @@
    "d": 1786507200,
    "w": 1536,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/great-blue-hole-aerial.jpg.webp"
+   "t": ".thumbs/great-blue-hole-aerial.jpg.webp",
+   "e": 0
   },
   {
    "n": "hammerhead-shark-sunrays-painting.webp",
@@ -62,8 +62,8 @@
    "d": 1786507364,
    "w": 1536,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/hammerhead-shark-sunrays-painting.webp.webp"
+   "t": ".thumbs/hammerhead-shark-sunrays-painting.webp.webp",
+   "e": 0
   },
   {
    "n": "red-chair-long-shadow.webp",
@@ -72,8 +72,8 @@
    "d": 1786507200,
    "w": 2000,
    "ht": 2000,
-   "e": 0,
-   "t": ".thumbs/red-chair-long-shadow.webp.webp"
+   "t": ".thumbs/red-chair-long-shadow.webp.webp",
+   "e": 0
   },
   {
    "n": "red-chairs-grid-white.webp",
@@ -82,8 +82,8 @@
    "d": 1786507200,
    "w": 2000,
    "ht": 1116,
-   "e": 0,
-   "t": ".thumbs/red-chairs-grid-white.webp.webp"
+   "t": ".thumbs/red-chairs-grid-white.webp.webp",
+   "e": 0
   },
   {
    "n": "santorini-domes-infinity-pool-sunset.webp",
@@ -92,8 +92,8 @@
    "d": 1786507323,
    "w": 2000,
    "ht": 1125,
-   "e": 0,
-   "t": ".thumbs/santorini-domes-infinity-pool-sunset.webp.webp"
+   "t": ".thumbs/santorini-domes-infinity-pool-sunset.webp.webp",
+   "e": 0
   },
   {
    "n": "snow-bench-footprints.webp",
@@ -102,8 +102,8 @@
    "d": 1786507200,
    "w": 1536,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/snow-bench-footprints.webp.webp"
+   "t": ".thumbs/snow-bench-footprints.webp.webp",
+   "e": 0
   },
   {
    "n": "spiral-staircase-two-figures.webp",
@@ -112,8 +112,8 @@
    "d": 1786507200,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/spiral-staircase-two-figures.webp.webp"
+   "t": ".thumbs/spiral-staircase-two-figures.webp.webp",
+   "e": 0
   },
   {
    "n": "surfer-inside-wave-barrel.webp",
@@ -122,8 +122,8 @@
    "d": 1786507419,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/surfer-inside-wave-barrel.webp.webp"
+   "t": ".thumbs/surfer-inside-wave-barrel.webp.webp",
+   "e": 0
   },
   {
    "n": "white-doorways-receding.png",
@@ -132,8 +132,8 @@
    "d": 1786507200,
    "w": 576,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/white-doorways-receding.png.webp"
+   "t": ".thumbs/white-doorways-receding.png.webp",
+   "e": 0
   },
   {
    "n": "white-feather-underwater.webp",
@@ -142,8 +142,8 @@
    "d": 1786507323,
    "w": 1536,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/white-feather-underwater.webp.webp"
+   "t": ".thumbs/white-feather-underwater.webp.webp",
+   "e": 0
   }
  ]
 }

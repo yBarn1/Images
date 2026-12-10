@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-26T22:35:15Z",
+ "generated": "2026-12-10T20:07:38Z",
  "folder": "storefronts",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 2,
+ "count": 3,
  "items": [
   {
    "n": "heb-plus-storefront-dusk.jpg",
@@ -12,8 +12,8 @@
    "d": 1787083799,
    "w": 2000,
    "ht": 1500,
-   "e": 0,
-   "t": ".thumbs/heb-plus-storefront-dusk.jpg.webp"
+   "t": ".thumbs/heb-plus-storefront-dusk.jpg.webp",
+   "e": 0
   },
   {
    "n": "office-depot-storefront.jpg",
@@ -22,8 +22,18 @@
    "d": 1788192399,
    "w": 2000,
    "ht": 1500,
+   "t": ".thumbs/office-depot-storefront.jpg.webp",
+   "e": 0
+  },
+  {
+   "n": "villa-auto-repair-shop-exterior.jpg",
+   "s": 485941,
+   "h1": "30c5064aa8ee0179b361b43bfc823b2582f721a8",
+   "d": 1796933004,
+   "w": 2560,
+   "ht": 1920,
    "e": 0,
-   "t": ".thumbs/office-depot-storefront.jpg.webp"
+   "t": ".thumbs/villa-auto-repair-shop-exterior.jpg.webp"
   }
  ]
 }
