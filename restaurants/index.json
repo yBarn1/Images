@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:20:30Z",
+ "generated": "2026-12-10T20:20:53Z",
  "folder": "restaurants",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1796934013,
    "w": 2560,
    "ht": 1920,
-   "e": 0,
-   "t": ".thumbs/gourmet-square-buffet-counter-chefs.jpg.webp"
+   "t": ".thumbs/gourmet-square-buffet-counter-chefs.jpg.webp",
+   "e": 0
   },
   {
    "n": "in-n-out-cedar-park-corner-patio.jpg",

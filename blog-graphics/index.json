@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T20:20:29Z",
+ "generated": "2026-12-10T20:20:52Z",
  "folder": "blog-graphics",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 6,
+ "count": 7,
  "items": [
   {
    "n": "automatic-rule-loading-600x400.png",
@@ -24,6 +24,16 @@
    "ht": 400,
    "t": ".thumbs/git-fork-600x400.png.webp",
    "e": 0
+  },
+  {
+   "n": "reeses-tree-baler-toy-ad.jpg",
+   "s": 72980,
+   "h1": "700d1bb8b0760dde048acc113f7e7b842a082d0b",
+   "d": 1796934034,
+   "w": 912,
+   "ht": 702,
+   "e": 0,
+   "t": ".thumbs/reeses-tree-baler-toy-ad.jpg.webp"
   },
   {
    "n": "reusable-markdown-ai-prompt-300x200.png",
