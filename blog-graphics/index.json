@@ -1,10 +1,70 @@
 {
- "generated": "2026-12-10T20:20:52Z",
+ "generated": "2026-12-21T03:38:03Z",
  "folder": "blog-graphics",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
- "count": 7,
+ "count": 30,
  "items": [
+  {
+   "n": "account-activation-email.png",
+   "s": 22022,
+   "h1": "611b6f4292b1aa198ae802fc41e44b5e1ac49df3",
+   "d": 1797824242,
+   "w": 1025,
+   "ht": 288,
+   "e": 0,
+   "t": ".thumbs/account-activation-email.png.webp"
+  },
+  {
+   "n": "ai-device-modeling.png",
+   "s": 175602,
+   "h1": "b40f71d0048b4acabdd7dfa9eabfb78a19985b3c",
+   "d": 1797824242,
+   "w": 841,
+   "ht": 443,
+   "e": 0,
+   "t": ".thumbs/ai-device-modeling.png.webp"
+  },
+  {
+   "n": "ai-model-agent-mcp.png",
+   "s": 423623,
+   "h1": "1b1cf9365d13959dad465e512620dad20ad87c7b",
+   "d": 1797824258,
+   "w": 595,
+   "ht": 731,
+   "e": 0,
+   "t": ".thumbs/ai-model-agent-mcp.png.webp"
+  },
+  {
+   "n": "archives-menu-redirect.png",
+   "s": 80632,
+   "h1": "eb617e6d87497e81c6c448df530c27a3a40ef7c9",
+   "d": 1797824242,
+   "w": 1052,
+   "ht": 599,
+   "e": 0,
+   "t": ".thumbs/archives-menu-redirect.png.webp"
+  },
+  {
+   "n": "author-dashboard.png",
+   "s": 3845,
+   "h1": "affd73d1fe8ef7efef71307966bb3cb903bd3b28",
+   "d": 1797824242,
+   "w": 175,
+   "ht": 143,
+   "e": 0,
+   "t": ".thumbs/author-dashboard.png.webp"
+  },
+  {
+   "n": "author-posts-menu.png",
+   "s": 170592,
+   "h1": "a0b58f063eaa0787123cd1c0f910bc9b8160b63f",
+   "d": 1797824242,
+   "w": 506,
+   "ht": 310,
+   "e": 0,
+   "t": ".thumbs/author-posts-menu.png.webp"
+  },
   {
    "n": "automatic-rule-loading-600x400.png",
    "s": 104754,
@@ -14,6 +74,76 @@
    "ht": 400,
    "t": ".thumbs/automatic-rule-loading-600x400.png.webp",
    "e": 0
+  },
+  {
+   "n": "child-theme-how-to.png",
+   "s": 253496,
+   "h1": "cb5462bf41f5c76c638d01c7b88829e10d842173",
+   "d": 1797824242,
+   "w": 1024,
+   "ht": 1024,
+   "e": 0,
+   "t": ".thumbs/child-theme-how-to.png.webp"
+  },
+  {
+   "n": "child-theme-pros-cons.png",
+   "s": 253496,
+   "h1": "cb5462bf41f5c76c638d01c7b88829e10d842173",
+   "d": 1797824242,
+   "w": 1024,
+   "ht": 1024,
+   "e": 0,
+   "t": ".thumbs/child-theme-pros-cons.png.webp"
+  },
+  {
+   "n": "child-theme-thumbnail.png",
+   "s": 236958,
+   "h1": "ee1378b509da8c4e383eecf0ac65435a6ec5d9b8",
+   "d": 1797824242,
+   "w": 1024,
+   "ht": 1024,
+   "e": 0,
+   "t": ".thumbs/child-theme-thumbnail.png.webp"
+  },
+  {
+   "n": "color-hex-code.png",
+   "s": 28403,
+   "h1": "b321147059781571d6239260205c0ac597f6b767",
+   "d": 1797824242,
+   "w": 1012,
+   "ht": 606,
+   "e": 0,
+   "t": ".thumbs/color-hex-code.png.webp"
+  },
+  {
+   "n": "color-name-and-code.png",
+   "s": 191387,
+   "h1": "b0036eee94ce0de0abf499afd1407a141d784f04",
+   "d": 1797824242,
+   "w": 1059,
+   "ht": 869,
+   "e": 0,
+   "t": ".thumbs/color-name-and-code.png.webp"
+  },
+  {
+   "n": "devops.png",
+   "s": 204079,
+   "h1": "1a0da9222d7c4a0938076e6e1d4d1a63b4087381",
+   "d": 1797824242,
+   "w": 628,
+   "ht": 377,
+   "e": 0,
+   "t": ".thumbs/devops.png.webp"
+  },
+  {
+   "n": "doe-basics.png",
+   "s": 207662,
+   "h1": "6a97e094677b152ddb62a345d201821d7e9e65da",
+   "d": 1797824242,
+   "w": 640,
+   "ht": 480,
+   "e": 0,
+   "t": ".thumbs/doe-basics.png.webp"
   },
   {
    "n": "git-fork-600x400.png",
@@ -26,14 +156,74 @@
    "e": 0
   },
   {
+   "n": "google-cloud-oauth2.png",
+   "s": 36828,
+   "h1": "2221e0da8fb32bd546da512662eccdc5e161c9f0",
+   "d": 1797824242,
+   "w": 951,
+   "ht": 518,
+   "e": 0,
+   "t": ".thumbs/google-cloud-oauth2.png.webp"
+  },
+  {
+   "n": "image-prompt-holiday-beach.jpg",
+   "s": 28592,
+   "h1": "cf7de7c6938a1d3ca53fef67ed9ebe7c389a97a9",
+   "d": 1797824242,
+   "w": 300,
+   "ht": 200,
+   "e": 0,
+   "t": ".thumbs/image-prompt-holiday-beach.jpg.webp"
+  },
+  {
+   "n": "mpc-vs-mpw.png",
+   "s": 21600,
+   "h1": "4b09da654017a6e07aa2c06b6cd2eeb211c4bfd0",
+   "d": 1797824242,
+   "w": 1000,
+   "ht": 354,
+   "e": 0,
+   "t": ".thumbs/mpc-vs-mpw.png.webp"
+  },
+  {
+   "n": "nvsram-technology.png",
+   "s": 59633,
+   "h1": "226c155c16bb334d1f79c02dd102f6e45b1e055f",
+   "d": 1797824242,
+   "w": 552,
+   "ht": 405,
+   "e": 0,
+   "t": ".thumbs/nvsram-technology.png.webp"
+  },
+  {
+   "n": "post-hoc-prediction-correction.jpg",
+   "s": 476313,
+   "h1": "abe55119fc560071247df940cb275889b2a42a19",
+   "d": 1797824242,
+   "w": 2560,
+   "ht": 1440,
+   "e": 0,
+   "t": ".thumbs/post-hoc-prediction-correction.jpg.webp"
+  },
+  {
+   "n": "probabilistic-ml-books.png",
+   "s": 471791,
+   "h1": "056e137b92a86474369b8d5a17a1a00667b647f7",
+   "d": 1797824258,
+   "w": 1156,
+   "ht": 1360,
+   "e": 0,
+   "t": ".thumbs/probabilistic-ml-books.png.webp"
+  },
+  {
    "n": "reeses-tree-baler-toy-ad.jpg",
    "s": 72980,
    "h1": "700d1bb8b0760dde048acc113f7e7b842a082d0b",
    "d": 1796934034,
    "w": 912,
    "ht": 702,
-   "e": 0,
-   "t": ".thumbs/reeses-tree-baler-toy-ad.jpg.webp"
+   "t": ".thumbs/reeses-tree-baler-toy-ad.jpg.webp",
+   "e": 0
   },
   {
    "n": "reusable-markdown-ai-prompt-300x200.png",
@@ -56,6 +246,26 @@
    "e": 0
   },
   {
+   "n": "role-based-redirection.png",
+   "s": 171338,
+   "h1": "51e5d4e89c39f1cba575ce4c68b2408d78981fdc",
+   "d": 1797824242,
+   "w": 573,
+   "ht": 325,
+   "e": 0,
+   "t": ".thumbs/role-based-redirection.png.webp"
+  },
+  {
+   "n": "synology-nat-loopback.png",
+   "s": 20208,
+   "h1": "1d88bd8560c42a4b210f8dbf0732d74d8f2580f6",
+   "d": 1797824242,
+   "w": 817,
+   "ht": 163,
+   "e": 0,
+   "t": ".thumbs/synology-nat-loopback.png.webp"
+  },
+  {
    "n": "time-series-inference-server-800x600.png",
    "s": 72035,
    "h1": "55b6446b03ce905493be96d3d7401a8480c6b225",
@@ -74,6 +284,26 @@
    "ht": 300,
    "t": ".thumbs/wide-narrow-doe-400x300.png.webp",
    "e": 0
+  },
+  {
+   "n": "wp-mail-smtp-site-mailer.png",
+   "s": 159928,
+   "h1": "432a8087d53fdd0f18fe2173395cf265d0484922",
+   "d": 1797824242,
+   "w": 1157,
+   "ht": 145,
+   "e": 0,
+   "t": ".thumbs/wp-mail-smtp-site-mailer.png.webp"
+  },
+  {
+   "n": "youtube-api-comparison.png",
+   "s": 83271,
+   "h1": "bb65a3ea90d398b278a0adb1326f817e3c9c090d",
+   "d": 1797824242,
+   "w": 1227,
+   "ht": 725,
+   "e": 0,
+   "t": ".thumbs/youtube-api-comparison.png.webp"
   }
  ]
 }
