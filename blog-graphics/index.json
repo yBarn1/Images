@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T03:38:03Z",
+ "generated": "2026-12-22T05:33:31Z",
  "folder": "blog-graphics",
  "thumb_dir": ".thumbs",
  "thumb_width": 480,
@@ -12,8 +12,8 @@
    "d": 1797824242,
    "w": 1025,
    "ht": 288,
-   "e": 0,
-   "t": ".thumbs/account-activation-email.png.webp"
+   "t": ".thumbs/account-activation-email.png.webp",
+   "e": 0
   },
   {
    "n": "ai-device-modeling.png",
@@ -22,8 +22,8 @@
    "d": 1797824242,
    "w": 841,
    "ht": 443,
-   "e": 0,
-   "t": ".thumbs/ai-device-modeling.png.webp"
+   "t": ".thumbs/ai-device-modeling.png.webp",
+   "e": 0
   },
   {
    "n": "ai-model-agent-mcp.png",
@@ -32,8 +32,8 @@
    "d": 1797824258,
    "w": 595,
    "ht": 731,
-   "e": 0,
-   "t": ".thumbs/ai-model-agent-mcp.png.webp"
+   "t": ".thumbs/ai-model-agent-mcp.png.webp",
+   "e": 0
   },
   {
    "n": "archives-menu-redirect.png",
@@ -42,8 +42,8 @@
    "d": 1797824242,
    "w": 1052,
    "ht": 599,
-   "e": 0,
-   "t": ".thumbs/archives-menu-redirect.png.webp"
+   "t": ".thumbs/archives-menu-redirect.png.webp",
+   "e": 0
   },
   {
    "n": "author-dashboard.png",
@@ -52,8 +52,8 @@
    "d": 1797824242,
    "w": 175,
    "ht": 143,
-   "e": 0,
-   "t": ".thumbs/author-dashboard.png.webp"
+   "t": ".thumbs/author-dashboard.png.webp",
+   "e": 0
   },
   {
    "n": "author-posts-menu.png",
@@ -62,8 +62,8 @@
    "d": 1797824242,
    "w": 506,
    "ht": 310,
-   "e": 0,
-   "t": ".thumbs/author-posts-menu.png.webp"
+   "t": ".thumbs/author-posts-menu.png.webp",
+   "e": 0
   },
   {
    "n": "automatic-rule-loading-600x400.png",
@@ -82,8 +82,8 @@
    "d": 1797824242,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/child-theme-how-to.png.webp"
+   "t": ".thumbs/child-theme-how-to.png.webp",
+   "e": 0
   },
   {
    "n": "child-theme-pros-cons.png",
@@ -92,8 +92,8 @@
    "d": 1797824242,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/child-theme-pros-cons.png.webp"
+   "t": ".thumbs/child-theme-pros-cons.png.webp",
+   "e": 0
   },
   {
    "n": "child-theme-thumbnail.png",
@@ -102,8 +102,8 @@
    "d": 1797824242,
    "w": 1024,
    "ht": 1024,
-   "e": 0,
-   "t": ".thumbs/child-theme-thumbnail.png.webp"
+   "t": ".thumbs/child-theme-thumbnail.png.webp",
+   "e": 0
   },
   {
    "n": "color-hex-code.png",
@@ -112,8 +112,8 @@
    "d": 1797824242,
    "w": 1012,
    "ht": 606,
-   "e": 0,
-   "t": ".thumbs/color-hex-code.png.webp"
+   "t": ".thumbs/color-hex-code.png.webp",
+   "e": 0
   },
   {
    "n": "color-name-and-code.png",
@@ -122,8 +122,8 @@
    "d": 1797824242,
    "w": 1059,
    "ht": 869,
-   "e": 0,
-   "t": ".thumbs/color-name-and-code.png.webp"
+   "t": ".thumbs/color-name-and-code.png.webp",
+   "e": 0
   },
   {
    "n": "devops.png",
@@ -132,8 +132,8 @@
    "d": 1797824242,
    "w": 628,
    "ht": 377,
-   "e": 0,
-   "t": ".thumbs/devops.png.webp"
+   "t": ".thumbs/devops.png.webp",
+   "e": 0
   },
   {
    "n": "doe-basics.png",
@@ -142,8 +142,8 @@
    "d": 1797824242,
    "w": 640,
    "ht": 480,
-   "e": 0,
-   "t": ".thumbs/doe-basics.png.webp"
+   "t": ".thumbs/doe-basics.png.webp",
+   "e": 0
   },
   {
    "n": "git-fork-600x400.png",
@@ -162,8 +162,8 @@
    "d": 1797824242,
    "w": 951,
    "ht": 518,
-   "e": 0,
-   "t": ".thumbs/google-cloud-oauth2.png.webp"
+   "t": ".thumbs/google-cloud-oauth2.png.webp",
+   "e": 0
   },
   {
    "n": "image-prompt-holiday-beach.jpg",
@@ -172,8 +172,8 @@
    "d": 1797824242,
    "w": 300,
    "ht": 200,
-   "e": 0,
-   "t": ".thumbs/image-prompt-holiday-beach.jpg.webp"
+   "t": ".thumbs/image-prompt-holiday-beach.jpg.webp",
+   "e": 0
   },
   {
    "n": "mpc-vs-mpw.png",
@@ -182,8 +182,8 @@
    "d": 1797824242,
    "w": 1000,
    "ht": 354,
-   "e": 0,
-   "t": ".thumbs/mpc-vs-mpw.png.webp"
+   "t": ".thumbs/mpc-vs-mpw.png.webp",
+   "e": 0
   },
   {
    "n": "nvsram-technology.png",
@@ -192,8 +192,8 @@
    "d": 1797824242,
    "w": 552,
    "ht": 405,
-   "e": 0,
-   "t": ".thumbs/nvsram-technology.png.webp"
+   "t": ".thumbs/nvsram-technology.png.webp",
+   "e": 0
   },
   {
    "n": "post-hoc-prediction-correction.jpg",
@@ -202,8 +202,8 @@
    "d": 1797824242,
    "w": 2560,
    "ht": 1440,
-   "e": 0,
-   "t": ".thumbs/post-hoc-prediction-correction.jpg.webp"
+   "t": ".thumbs/post-hoc-prediction-correction.jpg.webp",
+   "e": 0
   },
   {
    "n": "probabilistic-ml-books.png",
@@ -212,8 +212,8 @@
    "d": 1797824258,
    "w": 1156,
    "ht": 1360,
-   "e": 0,
-   "t": ".thumbs/probabilistic-ml-books.png.webp"
+   "t": ".thumbs/probabilistic-ml-books.png.webp",
+   "e": 0
   },
   {
    "n": "reeses-tree-baler-toy-ad.jpg",
@@ -252,8 +252,8 @@
    "d": 1797824242,
    "w": 573,
    "ht": 325,
-   "e": 0,
-   "t": ".thumbs/role-based-redirection.png.webp"
+   "t": ".thumbs/role-based-redirection.png.webp",
+   "e": 0
   },
   {
    "n": "synology-nat-loopback.png",
@@ -262,8 +262,8 @@
    "d": 1797824242,
    "w": 817,
    "ht": 163,
-   "e": 0,
-   "t": ".thumbs/synology-nat-loopback.png.webp"
+   "t": ".thumbs/synology-nat-loopback.png.webp",
+   "e": 0
   },
   {
    "n": "time-series-inference-server-800x600.png",
@@ -292,8 +292,8 @@
    "d": 1797824242,
    "w": 1157,
    "ht": 145,
-   "e": 0,
-   "t": ".thumbs/wp-mail-smtp-site-mailer.png.webp"
+   "t": ".thumbs/wp-mail-smtp-site-mailer.png.webp",
+   "e": 0
   },
   {
    "n": "youtube-api-comparison.png",
@@ -302,8 +302,8 @@
    "d": 1797824242,
    "w": 1227,
    "ht": 725,
-   "e": 0,
-   "t": ".thumbs/youtube-api-comparison.png.webp"
+   "t": ".thumbs/youtube-api-comparison.png.webp",
+   "e": 0
   }
  ]
 }
